@@ -1,7 +1,7 @@
 {
   "id": "neodex.memoire",
   "name": "Mémoire",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "author": "NDesumeur",
   "description": "Le jeu de mémoire avec les logos de NeoDex : retourne les cartes deux par deux et retrouve toutes les paires en un minimum de coups. De 6 à 24 paires, logos tirés au hasard à chaque partie, chrono, et record de coups pour chaque taille. Pixel art : cartes au dos décoré qui se retournent pour de vrai, plateau à la taille de l'écran, plein écran, clavier et manette.",
   "icon": "icon.png",
@@ -101,7 +101,8 @@
       "id": "temps18",
       "nom": "Expert (temps)",
       "sens": "bas",
-      "format": "temps"
+      "format": "temps",
+      "mondial": true
     }
   ]
 }
