@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.memoire",
   "repo": "NDesumeur/neodex-plugin-memoire",
-  "version": "1.3.0",
-  "sha256": "8f95c5b548b014746026b964670ed6ee0a050cd81b6b94193a9012c792031453",
-  "approvedAt": "2026-11-25T17:16:43.333Z",
+  "version": "1.3.1",
+  "sha256": "6f4e3c6f260d2cbf7e711151922d0b90f6698636b9f1731f3af50835335f6acf",
+  "approvedAt": "2026-12-03T13:21:54.778Z",
   "neobase": ">=4.0.0",
-  "signature": "aK/pdadjzJyUWGGBL9AwRTR79xdkvEBLV5ZVZNn+nZKcnr+H6s3RqzBcQsXjOea8j3RD2WOL3MUPMGwER12ICA=="
+  "signature": "Y4e0KjLVlBNpJCOMOjZ35GZ03WcZ496zI2MwBL0Rp2vsYSR8W5gqyaJHJfgO7i7RE2w6UJAhSwTYgk6jnyYYBw=="
 }
